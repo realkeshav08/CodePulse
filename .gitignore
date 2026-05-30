@@ -11,8 +11,6 @@ node_modules/
 /build
 
 # Environment variables (.env.example is committed as a template)
-.env
-.env.*
 !.env.example
 
 # OS files
@@ -34,7 +32,6 @@ yarn-error.log*
 
 # IDEs and editors
 .idea/
-.vscode/
 *.suo
 *.ntvs*
 *.njsproj
@@ -56,3 +53,4 @@ out
 # AI tooling
 .gemini/
 .claude/
+config.bat
